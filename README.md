@@ -1,3 +1,13 @@
+> [!WARNING]
+> **⚠️ 本仓库已归档，不再维护（Archived & No Longer Maintained）**
+>
+> 请迁移并使用 **[nsh-platform-harmonyos](https://github.com/huacnlee/nsh-platform-harmonyos)**。
+>
+> This repository is archived and no longer maintained. Please use
+**[nsh-platform-harmonyos](https://github.com/huacnlee/nsh-platform-harmonyos)** instead.
+
+
+----
 # arkit
 
 `arkit` is a Dioxus 0.7 native renderer for OpenHarmony ArkUI. Applications use normal Dioxus components, `rsx!`, signals, hooks, async resources, and `dioxus-router`; the framework translates Dioxus mutations into ArkUI native nodes.
